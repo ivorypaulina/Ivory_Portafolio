@@ -1,0 +1,28 @@
+#experience { background: var(--bg); }
+
+.timeline { position: relative; padding-left: 2rem; }
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0; width: 1px;
+  background: linear-gradient(to bottom, var(--rose), var(--lavender) 60%, transparent);
+}
+
+.tl-item { position: relative; padding-bottom: 3rem; }
+.tl-dot {
+  position: absolute;
+  left: -2.32rem; top: 0.4rem;
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: var(--rose);
+  border: 2px solid var(--bg);
+}
+
+.tl-date { font-family: var(--font-m); font-size: 0.72rem; color: var(--rose); margin-bottom: 0.4rem; }
+.tl-role { font-family: var(--font-d); font-size: 1.2rem; font-weight: 700; color: var(--white); margin-bottom: 0.15rem; }
+.tl-co { font-size: 0.88rem; color: var(--muted); margin-bottom: 0.8rem; }
+.tl-desc { font-size: 0.9rem; color: var(--light); line-height: 1.75; max-width: 600px; }
+
+.tl-list { list-style: none; margin-top: 0.7rem; }
+.tl-list li { font-size: 0.85rem; color: var(--muted); padding-left: 1rem; position: relative; margin-bottom: 0.3rem; }
+.tl-list li::before { content: '→'; position: absolute; left: 0; color: var(--rose); font-size: 0.72rem; }
