@@ -2,11 +2,11 @@
 
 Portafolio web personal desarrollado con React y Vite para presentar información profesional, habilidades, proyectos y datos de contacto.
 
-## 📖 Descripción
+## Descripción
 
 Este proyecto consiste en una página web de portafolio profesional diseñada para mostrar mi perfil como estudiante y desarrolladora de software. La aplicación presenta una interfaz moderna, responsiva y atractiva, permitiendo a los visitantes conocer mi formación académica, habilidades técnicas y proyectos desarrollados.
 
-## 🚀 Tecnologías Utilizadas
+## Tecnologías Utilizadas
 
 * React
 * Vite
@@ -26,7 +26,7 @@ Este proyecto consiste en una página web de portafolio profesional diseñada pa
 * Información de contacto.
 * Navegación intuitiva.
 
-## 📂 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```text
 src/
@@ -37,7 +37,7 @@ src/
 └── index.css
 ```
 
-## ⚙️ Instalación y Ejecución
+## Instalación y Ejecución
 
 1. Clonar el repositorio:
 
@@ -69,15 +69,15 @@ npm run dev
 http://localhost:5173
 ```
 
-## 🌐 Despliegue
+## Despliegue
 
 El proyecto se encuentra desplegado mediante GitHub Pages.
 
-## 🎯 Objetivo
+## Objetivo
 
 Desarrollar un portafolio web personal que permita mostrar de manera profesional mis conocimientos, habilidades y proyectos realizados durante mi formación en Desarrollo de Software.
 
-## 👩‍💻 Autor
+## Autor
 
 **Ivory Paulina Cando**
 
